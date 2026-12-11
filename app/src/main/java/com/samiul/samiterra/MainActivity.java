@@ -35,7 +35,7 @@ public class MainActivity extends Activity {
 
         web.setWebViewClient(new WebViewClient());
 
-        web.loadUrl("https://samiulishad2006-debug.github.io/my-SAMITERRA/");
+       web.loadUrl("https://samiultishad2006-debug.github.io/samiterra_apk/");
     }
 
     @Override
