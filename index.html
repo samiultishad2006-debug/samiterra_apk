@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SAMITERRA – Protecting Land. Empowering People.</title>
+<meta name="claude:search" content="SAMITERRA is a land protection website for Bangladesh. Visitors browse features such as a digital land vault, smart land map and AI assistant, then sign in to a sample dashboard with land records, documents and dispute reports. Deep green, navy and gold SaaS look; English and Bengali. Uses sample data only.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Fraunces:wght@600;700&display=swap">
+<style>
+:root{--g:#0b3d2e;--g2:#16794a;--navy:#0a1730;--gold:#c9a24b;--bg:#f8f7f2;--tx:#14201b;--mut:#55655d;--card:#fff;--bd:#e3e6df;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0a1511;--tx:#eef3ef;--mut:#9db0a6;--card:#10221b;--bd:#1f3a2f;color-scheme:dark}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 "Hind Siliguri",system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,"Hind Siliguri",Georgia,serif;line-height:1.15;margin:0 0 .5em}
+a{color:inherit}.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff}
+header .wrap{display:flex;align-items:center;gap:14px;min-height:68px}
+.logo{font:700 22px Fraunces,serif;text-decoration:none;color:#fff;display:flex;gap:8px;align-items:center;letter-spacing:.5px}.logo i{font-style:normal;color:#5ddf97}
+nav{display:flex;gap:4px;margin-left:auto;align-items:center}
+nav a{padding:10px 11px;border-radius:10px;text-decoration:none;font-size:15px;color:#d5e2db;white-space:nowrap}nav a:hover{background:#ffffff18;color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:14px;font:600 17px inherit;font-family:inherit;border:2px solid transparent;cursor:pointer;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.gold{background:var(--gold);color:#1b1503}.ghost{border-color:#ffffff66;color:#fff;background:#ffffff10}.dk{background:var(--g);color:#fff}.sm{min-height:42px;padding:0 16px;font-size:15px}
+#burger{display:none;margin-left:auto;background:none;border:0;color:#fff;font-size:28px;min-height:48px;min-width:48px}
+.hero{background:radial-gradient(1000px 500px at 80% 0,#16794a55,transparent),linear-gradient(160deg,var(--g),var(--navy));color:#fff;padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,58px)}.hero p{color:#cfe0d6;font-size:19px;max-width:520px}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero figure{margin:0;border-radius:24px;overflow:hidden;border:3px solid var(--gold);box-shadow:0 30px 60px #0008;transform:rotate(1.5deg)}
+.hero img{width:100%;display:block}
+.hero small{display:block;margin-top:10px;color:#9fb8aa;font-size:13px}
+section.s{padding:72px 0}.s h2{font-size:clamp(28px,3.6vw,42px)}.lead{color:var(--mut);max-width:640px}
+.grid{display:grid;gap:18px;margin-top:28px}.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:1fr 1fr}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:22px;box-shadow:0 10px 30px #0b3d2e12}
+.fc{transition:transform .2s,box-shadow .2s,border-color .2s}.fc:hover{transform:translateY(-5px);border-color:var(--gold);box-shadow:0 18px 40px #0b3d2e26}
+.fc .ic{width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,var(--g2),var(--g));display:grid;place-items:center;font-size:25px;margin-bottom:12px}
+.fc h3{font-size:19px;font-family:inherit;font-weight:700}.fc p{margin:0;color:var(--mut);font-size:15px}
+.dark{background:var(--navy);color:#fff}.dark .lead,.dark .card p{color:#b9cbc1}.dark .card{background:#ffffff0d;border-color:#ffffff22;backdrop-filter:blur(10px)}
+.step{counter-increment:st}.steps{counter-reset:st}.step:before{content:counter(st);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#1b1503;font-weight:700;margin-bottom:10px}
+.map{width:100%;border-radius:16px;background:#cfe6d2;display:block}.map g{cursor:pointer}.map g:hover circle,.map g.on circle{fill:var(--gold)}
+.info{margin-top:12px;padding:14px 16px;border-radius:14px;background:var(--bg);border:1px solid var(--bd);font-size:15px;min-height:96px}
+.chat{display:flex;flex-direction:column;gap:10px;height:340px;overflow:auto;padding:6px}
+.msg{max-width:86%;padding:10px 14px;border-radius:16px;font-size:15px}.me{align-self:flex-end;background:var(--g);color:#fff}.ai{background:var(--bg);border:1px solid var(--bd)}
+.bar{display:flex;gap:8px;margin-top:10px}input,select,textarea{font:inherit;color:var(--tx);background:var(--card);border:2px solid var(--bd);border-radius:12px;padding:12px 14px;width:100%;min-height:50px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.chip{border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:99px;padding:8px 14px;font:inherit;font-size:14px;cursor:pointer;min-height:40px}
+details{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px 20px;margin-bottom:12px}summary{font-weight:600;cursor:pointer;min-height:28px}details p{margin:10px 0 0;color:var(--mut)}
+.tag{display:inline-block;font-size:12px;padding:3px 10px;border-radius:99px;background:#c9a24b33;color:#8a6a1c;font-weight:600}
+footer{background:var(--navy);color:#9fb3a8;padding:32px 0;text-align:center;font-size:14px}
+dialog{border:0;border-radius:24px;padding:28px;width:min(420px,92vw);background:var(--card);color:var(--tx);box-shadow:0 30px 80px #000a}dialog::backdrop{background:#000a}
+.err{color:#c0392b;font-size:14px;min-height:20px}label{font-weight:600;font-size:15px;display:block;margin:12px 0 4px}
+/* app */
+#app{display:none;min-height:80vh}.shell{display:grid;grid-template-columns:230px 1fr;gap:24px;padding:28px 20px;max-width:1280px;margin:0 auto}
+.side{display:flex;flex-direction:column;gap:6px;position:sticky;top:84px;align-self:start}
+.side a{padding:13px 16px;border-radius:12px;text-decoration:none;font-weight:600;border:1px solid transparent}.side a.on{background:var(--g);color:#fff}.side a:hover:not(.on){border-color:var(--bd);background:var(--card)}
+.stat b{font:700 34px Fraunces,serif;display:block;color:var(--g2)}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--bd)}.sc{overflow-x:auto}
+.ok{color:#16794a}.warn{color:#b7791f}.bad{color:#c0392b}
+@media(max-width:1020px){.g4{grid-template-columns:1fr 1fr}.hero .wrap{grid-template-columns:1fr}.hero figure{transform:none}nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--navy);flex-direction:column;align-items:stretch;padding:12px 20px 20px}nav.open{display:flex}#burger{display:block}.shell{grid-template-columns:1fr}.side{flex-direction:row;overflow-x:auto;position:static}.side a{white-space:nowrap}}
+@media(max-width:640px){.g4,.g3,.g2{grid-template-columns:1fr}section.s{padding:48px 0}.btn{width:100%}.sm{width:auto}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#home"><i>🌿</i>SAMITERRA</a>
+<button id="burger" aria-label="Menu">☰</button>
+<nav id="nav">
+<a href="#home" data-t="n_home">Home</a><a href="#about" data-t="n_about">About Us</a><a href="#services" data-t="n_serv">Our Services</a><a href="#mapdemo" data-t="n_map">Smart Land Map</a><a href="#aidemo" data-t="n_ai">AI Assistant</a><a href="#protection" data-t="n_prot">Land Protection</a><a href="#contact" data-t="n_contact">Contact</a>
+<button class="btn ghost sm" id="lang">বাংলা</button>
+<button class="btn gold sm" id="loginBtn" data-t="login">Login / Register</button>
+</nav></div></header>
+
+<main id="land">
+<section class="hero" id="home"><div class="wrap">
+<div>
+<h1 data-t="h1">Your Land. Your Rights. Your Future.</h1>
+<p data-t="sub">An intelligent platform to protect land, manage property information, and make land-related services easier for everyone.</p>
+<div class="row"><a class="btn gold" href="#services" data-t="explore">Explore Platform</a><button class="btn ghost" id="start" data-t="start">Get Started</button></div>
+<small>A Samiul Innovation</small>
+</div>
+<figure><img src="data:image/jpeg;base64,PASTE_YOUR_IMAGE_HERE" alt="Founder and local community looking at a rural building and open land with a digital map overlay"></figure>
+</div></section>
+
+<section class="s" id="about"><div class="wrap">
+<h2 data-t="t_about">Land worries should not keep families awake</h2>
+<p class="lead" data-t="p_about">SAMITERRA helps people in Bangladesh keep land papers in one place, understand them in simple Bangla, and spot warning signs early. It is a support tool. It does not replace the land office or a lawyer.</p>
+</div></section>
+
+<section class="s" id="services" style="padding-top:0"><div class="wrap">
+<h2 data-t="t_serv">Everything for your land, in one place</h2>
+<div class="grid g4" id="feat"></div>
+</div></section>
+
+<section class="s dark" id="mapdemo"><div class="wrap">
+<h2 data-t="t_map">Smart Land Map preview</h2><p class="lead" data-t="p_map">Tap a pin to see the plot details. Sample data only.</p>
+<div class="grid g2"><div class="card" id="mapbox1"></div><div class="card"><h3 data-t="t_ai">AI Land Assistant preview</h3><div id="chatbox1"></div></div></div>
+</div></section>
+
+<section class="s" id="how"><div class="wrap">
+<h2 data-t="t_how">How SAMITERRA works</h2>
+<div class="grid g4 steps">
+<div class="card step"><h3>Add</h3><p>Enter plot details or upload deed photos.</p></div>
+<div class="card step"><h3>Organise</h3><p>Records and documents are sorted by plot.</p></div>
+<div class="card step"><h3>Check</h3><p>The assistant flags missing papers and mismatches.</p></div>
+<div class="card step"><h3>Act</h3><p>Follow clear next steps or ask for legal help.</p></div>
+</div></div></section>
+
+<section class="s" id="protection" style="padding-top:0"><div class="wrap">
+<h2 data-t="t_prot">Land protection process</h2>
+<div class="grid g3">
+<div class="card"><h3>Before you buy</h3><p>Checklist: khatian, mutation, tax receipts, seller identity, chain of ownership.</p></div>
+<div class="card"><h3>While you own</h3><p>Keep documents backed up, track tax payments and boundary notes with dated photos.</p></div>
+<div class="card"><h3>If there is a dispute</h3><p>Record events with dates, collect papers, and get guidance on which office or lawyer to approach.</p></div>
+</div>
+<h2 style="margin-top:56px" data-t="t_why">Why choose SAMITERRA</h2>
+<div class="grid g3">
+<div class="card"><h3>Made for Bangladesh</h3><p>Bangla first, decimal and katha calculators, local terms.</p></div>
+<div class="card"><h3>Simple for everyone</h3><p>Large buttons, plain words, voice help for elders.</p></div>
+<div class="card"><h3>Honest by design</h3><p>No false government approval claims. Records are marked as self-entered until checked by the proper authority.</p></div>
+</div></div></section>
+
+<section class="s dark"><div class="wrap">
+<h2>What users could say <span class="tag">Sample content</span></h2>
+<div class="grid g3">
+<div class="card"><p>“I found all my father’s papers in one place.”</p><b>Sample user, Savar</b></div>
+<div class="card"><p>“The checklist stopped me from rushing a purchase.”</p><b>Sample user, Gazipur</b></div>
+<div class="card"><p>“The voice help is easy for my mother.”</p><b>Sample user, Dhaka</b></div>
+</div></div></section>
+
+<section class="s" id="faq"><div class="wrap" style="max-width:820px">
+<h2 data-t="t_faq">Frequently asked questions</h2>
+<details><summary>Is SAMITERRA an official government service?</summary><p>No. It is a private support tool. Official ownership is decided only by the land office and courts.</p></details>
+<details><summary>Is my data safe?</summary><p>This preview uses sample data only. The production version will need encryption and a real backend.</p></details>
+<details><summary>Can I use it in Bangla?</summary><p>Yes. Use the language button in the top bar.</p></details>
+<details><summary>Does the AI give legal advice?</summary><p>No. It gives general information and points you to a qualified lawyer or office.</p></details>
+</div></section>
+
+<section class="s" id="contact" style="padding-top:0"><div class="wrap" style="max-width:640px">
+<h2 data-t="t_contact">Contact us</h2>
+<div class="card"><label for="cn">Name</label><input id="cn"><label for="cm">Message</label><textarea id="cm" rows="4"></textarea>
+<p class="err" id="cerr" style="color:var(--g2)"></p><button class="btn dk" id="csend">Send message</button></div>
+</div></section>
+</main>
+
+<main id="app"></main>
+<footer>© 2026 SAMITERRA · A Samiul Innovation · Sample preview, not an official land service.</footer>
+
+<dialog id="dlg"><h2 style="font-size:26px" data-t="login">Login / Register</h2>
+<form id="lf"><label for="u">Username</label><input id="u" autocomplete="username"><label for="p">Password</label><input id="p" type="password" autocomplete="current-password">
+<p class="err" id="lerr" role="alert"></p><div style="display:flex;gap:10px"><button class="btn dk" type="submit">Login</button><button class="btn sm ghost" type="button" id="lx" style="color:var(--tx);border-color:var(--bd)">Cancel</button></div></form></dialog>
+
+<script>
+var T={en:{n_home:"Home",n_about:"About Us",n_serv:"Our Services",n_map:"Smart Land Map",n_ai:"AI Assistant",n_prot:"Land Protection",n_contact:"Contact",login:"Login / Register",h1:"Your Land. Your Rights. Your Future.",sub:"An intelligent platform to protect land, manage property information, and make land-related services easier for everyone.",explore:"Explore Platform",start:"Get Started"},
+bn:{n_home:"হোম",n_about:"আমাদের সম্পর্কে",n_serv:"আমাদের সেবা",n_map:"স্মার্ট ল্যান্ড ম্যাপ",n_ai:"এআই সহকারী",n_prot:"ভূমি সুরক্ষা",n_contact:"যোগাযোগ",login:"লগইন / রেজিস্টার",h1:"আপনার জমি। আপনার অধিকার। আপনার ভবিষ্যৎ।",sub:"জমি সুরক্ষা, সম্পত্তির তথ্য ব্যবস্থাপনা এবং ভূমি সেবা সবার জন্য সহজ করার একটি বুদ্ধিমান প্ল্যাটফর্ম।",explore:"প্ল্যাটফর্ম দেখুন",start:"শুরু করুন",t_about:"জমির চিন্তা যেন ঘুম কেড়ে না নেয়",t_serv:"জমির সব সেবা এক জায়গায়",t_map:"স্মার্ট ল্যান্ড ম্যাপ প্রিভিউ",p_map:"পিনে ট্যাপ করে জমির তথ্য দেখুন। শুধু নমুনা তথ্য।",t_ai:"এআই ল্যান্ড সহকারী",t_how:"SAMITERRA কীভাবে কাজ করে",t_prot:"ভূমি সুরক্ষা প্রক্রিয়া",t_why:"কেন SAMITERRA",t_faq:"সাধারণ জিজ্ঞাসা",t_contact:"যোগাযোগ করুন"}};
+var F=[["🗄️","Digital Land Vault","জমির ডিজিটাল ভল্ট","Keep deeds, khatian and receipts safe and sorted."],["📄","AI Document Analysis","এআই নথি বিশ্লেষণ","Plain-language summary of your land papers."],["🗺️","Smart Land Mapping","স্মার্ট জমি ম্যাপিং","See plots and boundaries on a simple map."],["⚖️","Land Dispute Management","জমি বিরোধ ব্যবস্থাপনা","Log events and evidence in order."],["👤","Ownership Information","মালিকানা তথ্য ব্যবস্থাপনা","Track owners, heirs and share details."],["🚨","Land Fraud Risk Alerts","জমি জালিয়াতি ঝুঁকি সতর্কতা","Warning signs like missing links in ownership."],["👨‍👩‍👧","Family Property Management","পারিবারিক সম্পত্তি","Share records with family members safely."],["🛡️","Land Buying Safety","জমি কেনার নিরাপত্তা","Step-by-step checklist before you pay."],["🎙️","AI Bengali Voice Assistant","এআই বাংলা ভয়েস সহকারী","Ask questions by speaking in Bangla."],["🏛️","Legal Help Center","আইনি সহায়তা কেন্দ্র","Find the right office and guidance."],["⏳","Land History Timeline","জমির ইতিহাস টাইমলাইন","Every transfer and update in one timeline."],["🧮","Smart Land Calculator","স্মার্ট জমি ক্যালকুলেটর","Convert decimal, katha, bigha and sq ft."]];
+var R=[{id:"P-1234",owner:"Samiul Azim Tishad",area:"5.00 decimal",loc:"Savar, Dhaka",st:"Self-entered",c:"warn",x:150,y:100,doc:3},{id:"P-1301",owner:"Sample Owner A",area:"12.5 decimal",loc:"Ashulia, Dhaka",st:"Documents complete",c:"ok",x:260,y:70,doc:6},{id:"P-1420",owner:"Sample Owner B",area:"3.2 decimal",loc:"Gazipur",st:"Dispute reported",c:"bad",x:300,y:170,doc:2},{id:"P-1555",owner:"Sample Owner C",area:"8.0 decimal",loc:"Tangail",st:"Needs mutation papers",c:"warn",x:80,y:190,doc:4}];
+var D=[["Sale deed – P-1234","PDF","2026-03-02"],["Khatian copy – P-1234","Photo","2026-03-02"],["Tax receipt 2025 – P-1234","PDF","2026-01-15"]];
+var X=[{p:"P-1420",t:"Boundary disagreement with neighbour",d:"2026-11-20",s:"Open"}];
+var lang="en",user=null,APP=["dashboard","records","vault","disputes","landmap","assistant","calc","landoffice","checklist"];
+try{user=sessionStorage.getItem("st_user")}catch(e){}
+var $=function(s){return document.querySelector(s)};
+function tr(){document.documentElement.lang=lang;document.querySelectorAll("[data-t]").forEach(function(e){var k=e.dataset.t;var v=(T[lang][k])||T.en[k];if(v)e.textContent=v});$("#lang").textContent=lang=="en"?"বাংলা":"English";fe()}
+function fe(){$("#feat").innerHTML=F.map(function(f){return '<div class="card fc"><div class="ic">'+f[0]+'</div><h3>'+(lang=="bn"?f[2]:f[1])+'</h3><p>'+f[3]+'</p></div>'}).join("")}
+var TR=[],CK={},CKI=["Seller’s ID matches the name on the land papers","Chain of ownership: all past deeds are available","Khatian (record of rights) matches plot number and area","Seller’s mutation (namjari) is complete","Latest land development tax receipt is paid","Mouza map location matches what you were shown","No dispute, case, mortgage or other claim found","Deed is registered and you apply for mutation after buying"];
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function lo(){var d=function(){$("#tb").innerHTML=TR.length?rows(TR):'<tr><td colspan="4">No applications yet. Add one above.</td></tr>'};$("#ta").onclick=function(){var n=$("#tn").value.trim();if(!n){$("#te").textContent="Enter the application or reference number.";return}$("#te").textContent="";TR.unshift([esc($("#ts").value),esc(n),esc($("#tt").value.trim()||"Not set"),new Date().toISOString().slice(0,10)]);$("#tn").value="";$("#tt").value="";d()};d()}
+function ck(){var d=function(){var n=0;for(var i=0;i<CKI.length;i++)if(CK[i])n++;$("#ckp").innerHTML='<b>'+n+' of '+CKI.length+' done</b><div style="height:12px;border-radius:9px;background:var(--bd);margin:8px 0"><div style="height:100%;width:'+(n*100/CKI.length)+'%;border-radius:9px;background:var(--g2)"></div></div><span class="'+(n==CKI.length?'ok':'warn')+'">'+(n==CKI.length?'All checks done. Still confirm with the land office before paying.':'Do not pay until every box is checked.')+'</span>'};$("#ckl").innerHTML=CKI.map(function(t,i){return '<label style="display:flex;gap:12px;align-items:flex-start;font-weight:500;margin:0;padding:12px 0;border-bottom:1px solid var(--bd)"><input type="checkbox" style="width:26px;min-height:26px;flex:none" data-i="'+i+'"'+(CK[i]?' checked':'')+'>'+t+'</label>'}).join("");$("#ckl").querySelectorAll("input").forEach(function(c){c.onchange=function(){CK[c.dataset.i]=c.checked;d()}});d()}
+var loc=null;function refreshMaps(){var a=$("#mapbox1"),b=$("#mb");if(a)mapB(a);if(b)mapB(b)}
+function bindLoc(el){var st=el.querySelector(".ls");el.querySelector(".gl").onclick=function(){if(!navigator.geolocation){st.textContent="This device or browser does not support location.";return}st.textContent="Finding your location…";navigator.geolocation.getCurrentPosition(function(p){loc={lat:p.coords.latitude,lng:p.coords.longitude,acc:Math.round(p.coords.accuracy)};refreshMaps()},function(e){st.textContent=e&&e.code==2?"Your device could not find its position. Turn on GPS or location services and try again.":e&&e.code==3?"Finding your location took too long. Try again with GPS on.":"Location is blocked (error 1). Previews often block it. Open the installed or hosted copy of the app, or allow location for this site in browser settings."},{enableHighAccuracy:true,timeout:15000})};el.querySelector(".ap").onclick=function(){if(!loc){st.textContent="Tap “Use my location” first.";return}R.push({id:"P-"+(1600+R.length),owner:user||"You",area:"Not set",loc:loc.lat.toFixed(4)+", "+loc.lng.toFixed(4),st:"Self-entered",c:"warn",lat:loc.lat,lng:loc.lng,x:200,y:130,doc:0});refreshMaps()}}
+function mapH(){R.forEach(function(r){if(r.lat&&loc){r.x=Math.max(15,Math.min(385,200+(r.lng-loc.lng)*111320*Math.cos(loc.lat*Math.PI/180)/4));r.y=Math.max(15,Math.min(245,130-(r.lat-loc.lat)*110540/4))}});var s=mapH0();var u=loc?'<circle cx="200" cy="130" r="20" fill="#2b7fff" opacity=".25"><animate attributeName="r" values="10;24;10" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="200" cy="130" r="7" fill="#2b7fff" stroke="#fff" stroke-width="3"/><text x="200" y="158" font-size="11" font-weight="700" fill="#0a1730" text-anchor="middle">You</text>':'';s=s.replace('</svg>',u+'</svg>');var t=loc?'You are at '+loc.lat.toFixed(5)+', '+loc.lng.toFixed(5)+' (accuracy about '+loc.acc+' m). Map scale: full width ≈ 1.6 km. Plots saved at your location are drawn relative to you.':'Location is off. Sample plots are shown. Tap “Use my location” to centre the map on you.';return '<div class="bar" style="flex-wrap:wrap;margin:0 0 12px"><button class="btn dk sm gl">📍 Use my location</button><button class="btn gold sm ap">➕ Add plot here</button>'+(loc?'<a class="btn sm ghost" style="color:var(--tx);border-color:var(--bd)" target="_blank" rel="noopener" href="https://www.google.com/maps?q='+loc.lat+','+loc.lng+'">Open in Google Maps</a>':'')+'</div><p class="ls" style="margin:0 0 10px;font-size:15px" aria-live="polite">'+t+'</p>'+s}
+function mapH0(){return '<svg class="map" viewBox="0 0 400 260" role="img" aria-label="Sample land map"><rect width="400" height="260" fill="#cfe6d2"/><path d="M0 220 Q120 190 200 215 T400 190 V260 H0Z" fill="#9fcfe0"/><path d="M40 40h120v80H40zM180 30h110v90H180zM220 140h130v70H220zM30 150h100v60H30z" fill="#a8d5ae" stroke="#16794a" stroke-dasharray="5 4"/>'+R.map(function(r,i){return '<g data-i="'+i+'" tabindex="0" role="button" aria-label="Plot '+r.id+'"><circle cx="'+r.x+'" cy="'+r.y+'" r="11" fill="#0b3d2e" stroke="#fff" stroke-width="3"/><text x="'+r.x+'" y="'+(r.y+4)+'" font-size="10" fill="#fff" text-anchor="middle">'+(i+1)+'</text></g>'}).join("")+'</svg><div class="info" aria-live="polite">Tap a numbered pin.</div>'}
+function mapB(el){el.innerHTML=mapH();bindLoc(el);el.querySelectorAll("g").forEach(function(g){var f=function(){var r=R[g.dataset.i];el.querySelectorAll("g").forEach(function(x){x.classList.remove("on")});g.classList.add("on");el.querySelector(".info").innerHTML="<b>Plot "+r.id+"</b> · "+r.area+"<br>Owner (as entered): "+r.owner+"<br>"+r.loc+" · <span class='"+r.c+"'>"+r.st+"</span>"};g.onclick=f;g.onkeydown=function(e){if(e.key=="Enter"||e.key==" "){e.preventDefault();f()}}})}
+function reply(q){q=q.toLowerCase();if(/buy|কিন|purchase/.test(q))return "Before buying: check the seller’s ID, the chain of deeds, khatian, mutation, and the latest tax receipt. Visit the land office to confirm. This is general information, not legal advice.";if(/dispute|বিরোধ|case/.test(q))return "Write down dates and events, keep copies of papers, and report it in Dispute Reports. For legal steps, please talk to a qualified lawyer.";if(/decimal|katha|calc/.test(q))return "Quick guide: 1 katha ≈ 1.65 decimal ≈ 720 sq ft (varies by region). Please confirm with your local measurement.";if(/mutation|নামজারি/.test(q))return "Mutation (namjari) updates the government record with the new owner. You usually need the deed, tax receipts and ID. Check the current process with your local office.";return "I can help with buying checks, disputes, mutation and area conversion. Try one of the suggestions below."}
+function chatB(el){el.innerHTML='<div class="chat" aria-live="polite"><div class="msg ai">Hello! Ask me about your land papers. I give general information only.</div></div><div class="chips">'+["How to buy land safely?","What is mutation?","Convert katha to decimal","I have a dispute"].map(function(c){return '<button class="chip">'+c+'</button>'}).join("")+'</div><div class="bar"><input placeholder="Type your question…" aria-label="Question"><button class="btn dk sm">Send</button></div>';var ch=el.querySelector(".chat"),inp=el.querySelector("input");function send(t){t=t.trim();if(!t)return;ch.insertAdjacentHTML("beforeend",'<div class="msg me"></div>');ch.lastChild.textContent=t;inp.value="";setTimeout(function(){ch.insertAdjacentHTML("beforeend",'<div class="msg ai"></div>');ch.lastChild.textContent=reply(t);ch.scrollTop=1e5},400);ch.scrollTop=1e5}el.querySelector(".bar button").onclick=function(){send(inp.value)};inp.onkeydown=function(e){if(e.key=="Enter")send(inp.value)};el.querySelectorAll(".chip").forEach(function(c){c.onclick=function(){send(c.textContent)}})}
+function rows(a){return a.map(function(r){return "<tr>"+r.map(function(c){return "<td>"+c+"</td>"}).join("")+"</tr>"}).join("")}
+function page(h){
+var b="";
+if(h=="dashboard")b='<h2>Welcome, '+user+'</h2><div class="grid g4"><div class="card stat"><b>'+R.length+'</b>Land records</div><div class="card stat"><b>'+D.length+'</b>Documents</div><div class="card stat"><b>'+X.length+'</b>Open disputes</div><div class="card stat"><b>2</b>Risk alerts</div></div><div class="grid g2"><div class="card"><h3>Risk alerts (sample)</h3><p class="warn">P-1555: mutation papers missing.</p><p class="bad">P-1420: dispute reported, evidence incomplete.</p></div><div class="card"><h3>Next steps</h3><p>1. Upload the 2025 tax receipt for P-1555.<br>2. Add photos of boundary marks for P-1420.<br>3. Ask the assistant about mutation.</p></div></div>';
+if(h=="records")b='<h2>Land records</h2><input id="q" placeholder="Search plot, owner or place" aria-label="Search"><div class="card sc" style="margin-top:14px"><table><thead><tr><th>Plot</th><th>Owner (as entered)</th><th>Area</th><th>Location</th><th>Status</th></tr></thead><tbody id="rb"></tbody></table></div><p class="lead">Status shows completeness of your records, not an official verification.</p>';
+if(h=="vault")b='<h2>Document vault</h2><div class="card"><label for="fi">Add a document</label><input type="file" id="fi"><p class="lead" style="margin:8px 0 0">Files stay on this device in this preview; only the name is listed.</p></div><div class="card sc" style="margin-top:16px"><table><thead><tr><th>Name</th><th>Type</th><th>Added</th></tr></thead><tbody id="db">'+rows(D)+'</tbody></table></div>';
+if(h=="disputes")b='<h2>Dispute reports</h2><div class="grid g2"><div class="card"><label for="dp">Plot</label><select id="dp">'+R.map(function(r){return "<option>"+r.id+"</option>"}).join("")+'</select><label for="dt">What happened?</label><textarea id="dt" rows="4"></textarea><p class="err" id="de"></p><button class="btn dk" id="ds">Save report</button></div><div class="card sc"><table><thead><tr><th>Plot</th><th>Issue</th><th>Date</th><th>Status</th></tr></thead><tbody id="xb">'+rows(X.map(function(x){return [x.p,x.t,x.d,x.s]}))+'</tbody></table></div></div>';
+if(h=="landmap")b='<h2>Smart land map</h2><div class="card" id="mb"></div>';
+if(h=="assistant")b='<h2>AI land assistant</h2><div class="card" id="cb"></div>';if(h=="calc")b='<h2>Land calculator</h2><div class="card"><label for="cv">Area</label><input id="cv" type="number" min="0" step="any" value="5"><label for="cu">Unit</label><select id="cu"><option>decimal</option><option>katha</option><option>bigha</option><option>acre</option><option>sq ft</option><option>sq m</option></select></div><div class="card sc" style="margin-top:16px"><table><tbody id="co"></tbody></table></div><p class="lead">Katha and bigha differ by region. This uses 1 katha = 720 sq ft and 1 bigha = 20 katha. Confirm with your local measurement.</p>';if(h=="checklist")b='<h2>Land buying checklist</h2><div class="card"><div id="ckp"></div><div id="ckl"></div></div><p class="lead">General guide only, not legal advice. Ask a lawyer before you pay.</p>';if(h=="landoffice"){var sv=[["Land development tax","Pay your yearly land tax online."],["e-Mutation (Namjari)","Apply to update ownership records after buying or inheriting."],["e-Porcha","Get a copy of your record of rights."],["e-Khatian and mouza map","View khatian and mouza map records."]];b='<h2>Land office services</h2><div class="card"><h3>Live connection status</h3><p><span class="tag" style="background:#c0392b22;color:#c0392b">Not connected</span></p><p class="lead">SAMITERRA is not linked to any government system, and no public data connection is available to us yet. The government has announced a “Land Service Gateway” to join LD Tax, e-Mutation, e-Porcha and e-Khatian. If official access is approved later, a live link would be added here. Until then, use the official site and track your applications by hand below.</p></div><div class="grid g2" style="margin-top:16px">'+sv.map(function(s){return '<div class="card"><h3>'+s[0]+'</h3><p class="lead" style="margin-top:0">'+s[1]+'</p><a class="btn dk sm" target="_blank" rel="noopener" href="https://land.gov.bd">Open land.gov.bd</a></div>'}).join("")+'</div><div class="card" style="margin-top:16px"><h3>My application tracker</h3><p class="lead" style="margin-top:0">You type these in yourself. SAMITERRA does not fetch them from the portal.</p><label for="ts">Service</label><select id="ts"><option>e-Mutation (Namjari)</option><option>Land tax</option><option>e-Porcha</option><option>e-Khatian</option></select><label for="tn">Application or reference number</label><input id="tn"><label for="tt">Status you see on the portal</label><input id="tt"><p class="err" id="te"></p><button class="btn dk" id="ta">Save to tracker</button><div class="sc" style="margin-top:14px"><table><thead><tr><th>Service</th><th>Number</th><th>Status</th><th>Saved</th></tr></thead><tbody id="tb"></tbody></table></div></div>'}
+var nav=APP.map(function(a){return '<a href="#'+a+'" class="'+(a==h?"on":"")+'">'+({dashboard:"Dashboard",records:"Land records",vault:"Document vault",disputes:"Dispute reports",landmap:"Smart map",assistant:"AI assistant",calc:"Land calculator",landoffice:"Land office services",checklist:"Buying checklist"})[a]+'</a>'}).join("")+'<a href="#" id="lo">Log out</a>';
+$("#app").innerHTML='<div class="shell"><aside class="side">'+nav+'</aside><div>'+b+'</div></div>';
+$("#lo").onclick=function(e){e.preventDefault();user=null;try{sessionStorage.removeItem("st_user")}catch(x){}location.hash="home";route()};
+if(h=="records"){var f=function(){var v=$("#q").value.toLowerCase();$("#rb").innerHTML=rows(R.filter(function(r){return (r.id+r.owner+r.loc).toLowerCase().indexOf(v)>-1}).map(function(r){return [r.id,r.owner,r.area,r.loc,"<span class='"+r.c+"'>"+r.st+"</span>"]}))};$("#q").oninput=f;f()}
+if(h=="vault")$("#fi").onchange=function(e){var f=e.target.files[0];if(f){D.unshift([f.name,f.type||"File",new Date().toISOString().slice(0,10)]);$("#db").innerHTML=rows(D)}};
+if(h=="disputes")$("#ds").onclick=function(){var t=$("#dt").value.trim();if(!t){$("#de").textContent="Please describe what happened.";return}X.unshift([$("#dp").value,t,new Date().toISOString().slice(0,10),"Open"].reduce(function(o,v,i){o[["p","t","d","s"][i]]=v;return o},{}));page("disputes")};
+if(h=="landmap"){mapB($("#mb"));if(!loc)$("#mb .gl").click()}if(h=="assistant")chatB($("#cb"));if(h=="landoffice")lo();if(h=="checklist")ck();if(h=="calc"){var UF={decimal:435.6,katha:720,bigha:14400,acre:43560,"sq ft":1,"sq m":10.7639};var cf=function(){var sf=(parseFloat($("#cv").value)||0)*UF[$("#cu").value];$("#co").innerHTML=rows(Object.keys(UF).map(function(k){return [k,(sf/UF[k]).toLocaleString(undefined,{maximumFractionDigits:3})]}))};$("#cv").oninput=cf;$("#cu").onchange=cf;cf()}window.scrollTo(0,0)}
+function route(){var h=location.hash.slice(1);if(APP.indexOf(h)>-1){if(!user){openL();return}$("#land").style.display="none";$("#app").style.display="block";page(h)}else{$("#land").style.display="";$("#app").style.display="none";if(h&&$("#"+h))$("#"+h).scrollIntoView()}
+$("#loginBtn").textContent=user?"Dashboard":(T[lang].login||T.en.login);$("#nav").classList.remove("open")}
+function openL(){$("#lerr").textContent="";$("#dlg").showModal();$("#u").focus()}
+$("#loginBtn").onclick=function(){user?location.hash="dashboard":openL()};$("#start").onclick=$("#loginBtn").onclick;$("#lx").onclick=function(){$("#dlg").close()};
+$("#lf").onsubmit=function(e){e.preventDefault();if($("#u").value.trim()=="samiull"&&$("#p").value=="26235473"){user="samiull";try{sessionStorage.setItem("st_user",user)}catch(x){}$("#dlg").close();$("#p").value="";location.hash="dashboard";route()}else $("#lerr").textContent="Wrong username or password. Please try again."};
+$("#lang").onclick=function(){lang=lang=="en"?"bn":"en";tr();route()};
+$("#burger").onclick=function(){$("#nav").classList.toggle("open")};
+$("#csend").onclick=function(){$("#cerr").textContent=$("#cn").value&&$("#cm").value?"Thank you. This preview does not send messages yet.":"Please fill in your name and message."};
+window.onhashchange=route;mapB($("#mapbox1"));chatB($("#chatbox1"));tr();route();
+</script>
+</body>
+</html>app/build.gradle
